@@ -1,6 +1,6 @@
 # TP1 - Étiquetage morpho-syntaxique (POS) avec un réseau récurrent
 
-PSTAL, Master IAAA, Aix-Marseille Université
+PSTAL, Master IAAA, Aix-Marseille Université<br>
 Mohammad Al Sharif
 
 ## 1. Objectif
@@ -82,9 +82,18 @@ L'exactitude calculée par `perf` en fin d'entraînement (86,10 %) correspond à
 Depuis la racine du dépôt :
 
 ```
-python TP1/train_postag.py sequoia/sequoia-ud.parseme.frsemcor.simple.train sequoia/sequoia-ud.parseme.frsemcor.simple.dev --model TP1/model.pt
-python TP1/predict_postag.py TP1/model.pt sequoia/sequoia-ud.parseme.frsemcor.simple.test TP1/test.pred
-python lib/evaluate.py -p TP1/test.pred -g sequoia/sequoia-ud.parseme.frsemcor.simple.test -t sequoia/sequoia-ud.parseme.frsemcor.simple.train
+python TP1/train_postag.py \
+    sequoia/sequoia-ud.parseme.frsemcor.simple.train \
+    sequoia/sequoia-ud.parseme.frsemcor.simple.dev \
+    --model TP1/model.pt
+
+python TP1/predict_postag.py TP1/model.pt \
+    sequoia/sequoia-ud.parseme.frsemcor.simple.test \
+    TP1/test.pred
+
+python lib/evaluate.py -p TP1/test.pred \
+    -g sequoia/sequoia-ud.parseme.frsemcor.simple.test \
+    -t sequoia/sequoia-ud.parseme.frsemcor.simple.train
 ```
 
 Options de `train_postag.py` : `--epochs`, `--d-embed`, `--d-hidden`, `--max-len`, `--model`.
