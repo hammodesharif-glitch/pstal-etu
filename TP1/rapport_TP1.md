@@ -1,7 +1,7 @@
 # TP1 - Étiquetage morpho-syntaxique (POS) avec un réseau récurrent
 
 PSTAL, Master IAAA, Aix-Marseille Université<br>
-Mohammad Al Sharif
+Mohamad Al Charif
 
 ## 1. Objectif
 
